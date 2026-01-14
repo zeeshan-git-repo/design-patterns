@@ -1,2 +1,2 @@
 # design-patterns
-Java design patterns demonstrated through robust, production-style implementations.
+Java design patterns demonstrated through robust, production-style implementations
